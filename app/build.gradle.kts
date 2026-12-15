@@ -7,7 +7,7 @@ plugins {
 // versionCode is derived, never hand-maintained, so it cannot drift or decrease:
 //   versionCode = X * 10000 + YY * 100 + ZZ
 // 0.01.00 -> 100, 0.04.00 -> 400, 1.00.00 -> 10000.
-val appVersionName = "0.02.02"
+val appVersionName = "0.02.03"
 
 val appVersionCode = run {
     val parts = appVersionName.split(".")

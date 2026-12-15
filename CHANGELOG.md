@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.02.03 — 2026-12-15
+
+- Refreshed app icon: a larger pin, with the route running through its eye. The themed-icon version is redrawn so the route reads as one continuous line.
+
 ## 0.02.02 — 2026-12-15
 
 - First public release, signed with the release key. Earlier test builds were signed differently, so uninstall them before installing this one; your settings will need to be set again.

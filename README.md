@@ -113,4 +113,4 @@ The icon sources (Affinity Designer file and master SVG) are in `assets/icons/`,
 
 The Obtainium badge is from the [Obtainium](https://github.com/ImranR98/Obtainium) project, hosted here as its documentation asks.
 
-MapIntentRouter is an independent project, not affiliated with or endorsed by General Magic (Magic Earth) or Google. Magic Earth is a trademark of General Magic. Google Maps is a trademark of Google LLC.
+MapIntentRouter is an independent project, not affiliated with or endorsed by Magic Lane (the company behind Magic Earth) or Google. Magic Earth is a trademark of Magic Lane. Google Maps is a trademark of Google LLC.
