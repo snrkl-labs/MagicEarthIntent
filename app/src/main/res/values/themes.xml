@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Platform themes only: all UI is Compose + Material3 (MagicEarthIntentTheme). These only
+         set the window before Compose draws, so there is no white flash in dark mode. -->
+    <style name="Theme.MagicEarthIntent" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.MagicEarthIntent.Translucent" parent="android:Theme.Translucent.NoTitleBar">
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

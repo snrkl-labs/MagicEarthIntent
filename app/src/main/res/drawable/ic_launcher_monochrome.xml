@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themed (monochrome) icon. Android keeps only alpha and tints it, so the pin is an outline over
+     an empty body. The weave is cut into the geometry: the route's
+     top half stops short of the outline (under), shows in the hole, and the lower half crosses
+     over with a gap in the outline. Generated geometry (computed with shapely
+     from the master icon design); regenerate rather than hand-edit. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="432"
+    android:viewportHeight="432">
+    <group android:pivotX="216" android:pivotY="216" android:scaleX="0.86" android:scaleY="0.86">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M222.6,133.4L227.1,134.5L231.2,136.4L235.6,139.6L238.7,143L241.9,148.6L243.4,154L243.6,160.3L242.4,165.8L247.9,169.3L252.1,172.8L255.6,176.3L259.8,181.7L264,172.4L266,162.6L266,153.6L264,143.7L260.3,135.1L254.5,126.8L247.9,120.6L239.5,115.4L230.9,112.2L220.9,110.7L117.1,110.7L117.1,133.2Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M214.6,183.4L209.7,184.4L205.2,186.3L201.2,189L197.6,192.5L194,198.5L192.3,204.5L192.1,211.1L193.7,217.4L152.4,257.9L148.9,262.1L146.1,266.7L144.1,271.6L142.7,277.2L142.3,283.4L142.7,288.7L143.9,294L146,299.1L148.7,303.8L152.4,308.3L157.1,312.4L162.8,315.8L169,318.1L174.7,319.2L265.7,319.4L265.7,341.9L333.2,308.2L265.7,274.4L265.7,296.9L178.1,296.9L173.1,295.8L168.6,292.6L165.8,288.3L164.8,283.3L165.8,277.8L168.5,273.5L210.4,232.6L214.6,233.4L219.5,233.4L223.4,232.7L228,231L232,228.6L235.6,225.3L238.5,221.5L240.2,218.1L241.9,212.1L242,205.7L240.6,199.7L237.2,193.5L232.9,189L226.9,185.3L221,183.6ZM219.2,192.4L209.2,202.2L201.1,210.2L201.1,206.7L202,202.9L203.3,200.1L205.7,197L209.4,194.2L213,192.8ZM218.7,224.4L228.8,214.5L233,210.3L231.6,215.4L228.4,219.8L224,222.9Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M241.1,290.9L251.4,262.9L256.3,247.4L260.1,232.6L261.9,223.5L262.8,214.8L262.7,206.5L261.5,199.7L259.3,193.1L255,185.3L249.4,178.5L242.6,172.9L234.8,168.7L226.2,166.1L217,165.2L207.9,166.1L199.1,168.8L191.5,172.9L184.7,178.5L179.1,185.3L174.8,193.1L172.1,201.7L171.2,208.8L171.7,219L173.3,229L181.1,221.3L180.3,214.4L180.4,207.3L181.4,201.8L183.8,195.1L188.6,187.6L195,181.5L201.1,177.8L206.1,175.8L211.4,174.6L217.1,174.2L222.7,174.6L228,175.8L233,177.8L237.7,180.5L241.9,183.7L245.5,187.6L250.3,195.1L253.2,203.6L253.9,209.1L253.8,214.4L252.2,226.2L247.7,244.9L241.1,265.2L231.4,290.9Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M184,266.7L193.1,290.9L202.8,290.9L191.2,259.8Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M220.7,337.8L226.5,325.4L207.6,325.4L213,337.1L214.8,339L216.8,339.7L219.4,339Z" />
+    </group>
+</vector>

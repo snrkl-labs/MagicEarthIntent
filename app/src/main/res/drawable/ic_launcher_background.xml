@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Adaptive icon background: the design's rounded-square gradient, full bleed (the launcher mask
+     supplies the shape). Gradient endpoints are the SVG's _Linear1 mapped through its transforms. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="432"
+    android:viewportHeight="432">
+    <path android:pathData="M0,0h432v432h-432z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="88.174"
+                android:startY="91.403"
+                android:endX="339.834"
+                android:endY="344.412"
+                android:startColor="#BFFFFA"
+                android:endColor="#0013FC" />
+        </aapt:attr>
+    </path>
+</vector>

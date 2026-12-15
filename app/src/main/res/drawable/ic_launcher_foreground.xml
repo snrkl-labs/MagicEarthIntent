@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drawn from the master icon design (432x432 artboard =
+     108dp at 4 units/dp). Glyphs keep their artboard positions, then the whole glyph is scaled 0.86 about the centre so its
+     corners stay inside the 66dp safe zone of round launcher masks. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="432"
+    android:viewportHeight="432">
+    <group android:pivotX="216" android:pivotY="216" android:scaleX="0.86" android:scaleY="0.86">
+    <!-- Layer order is the weave: route top half under the pin, so it shows through the pin's
+         hole; route bottom half and arrow over the pin. -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="22.5"
+        android:strokeLineJoin="round"
+        android:pathData="M117.089,121.902L218.89,121.902C233.545,121.902 246.743,130.77 252.282,144.339C257.82,157.908 254.596,173.478 244.127,183.733C228.968,198.581 217.064,210.24 217.064,210.24" />
+    <group
+        android:scaleX="1.176023"
+        android:scaleY="1.176023"
+        android:translateX="-36.956698"
+        android:translateY="7.376884">
+        <path
+            android:fillType="evenOdd"
+            android:pathData="M216,278.718C216,278.718 180.817,204.834 180.817,173.169C180.817,153.751 196.582,137.986 216,137.986C235.418,137.986 251.183,153.751 251.183,173.169C251.183,204.834 216,278.718 216,278.718ZM216,153.417C206.337,153.417 198.492,161.262 198.492,170.925C198.492,180.588 206.337,188.433 216,188.433C225.663,188.433 233.508,180.588 233.508,170.925C233.508,161.262 225.663,153.417 216,153.417Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="112.583"
+                    android:startY="83.508"
+                    android:endX="112.583"
+                    android:endY="242.509"
+                    android:startColor="#2300EC"
+                    android:endColor="#FF6E1B" />
+            </aapt:attr>
+        </path>
+    </group>
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="22.5"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:pathData="M217.064,210.24C217.064,210.24 187.877,238.829 161.043,265.112C153.753,272.252 151.509,283.094 155.365,292.541C159.221,301.989 168.41,308.164 178.615,308.164" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="22.5"
+        android:pathData="M178.615,308.164L279.202,308.164" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M265.702,274.414L333.202,308.164L265.702,341.914L265.702,274.414Z" />
+    </group>
+</vector>

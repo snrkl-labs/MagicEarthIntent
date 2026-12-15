@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App name and display names. -->
+    <string name="app_name" translatable="false">MapIntentRouter</string>
+    <string name="share_target_label">Open in Magic Earth</string>
+
+    <!-- Failure Alert -->
+    <string name="failure_title">Couldn\'t open in Magic Earth</string>
+    <string name="failure_reason_no_coordinates">This link has no coordinates.</string>
+    <string name="failure_reason_short_link">The short link couldn\'t be resolved: %1$s.</string>
+    <string name="failure_reason_network_off">Network access is off for MapIntentRouter. Short links need it to find where they point. Turn on the Network permission in App settings, or open the link in the browser.</string>
+    <string name="failure_reason_not_installed">Magic Earth isn\'t installed in this profile.</string>
+    <string name="failure_reason_not_recognised">This isn\'t a Google Maps link that MapIntentRouter recognises.</string>
+    <string name="failure_original_link">Link</string>
+    <string name="failure_resolved_link">Resolved link</string>
+    <string name="action_copy_link">Copy link</string>
+    <string name="action_open_in_browser">Open in browser</string>
+    <string name="action_close">Close</string>
+    <string name="action_app_settings">App settings</string>
+
+    <!-- Search Notice: a Directions link whose destination has no coordinates -->
+    <string name="search_notice_title">Can\'t open this link directly</string>
+    <string name="search_notice_body">This route\'s destination has no coordinates, so Magic Earth can\'t start directions to it. MapIntentRouter will search Magic Earth for it instead:</string>
+    <string name="search_notice_confirm">Search in Magic Earth</string>
+    <string name="search_notice_cancel">Cancel</string>
+    <string name="progress_resolving">Resolving short link</string>
+
+    <!-- Control Panel: Link handling -->
+    <string name="section_link_handling">Link handling</string>
+    <string name="link_handling_explainer">Android only sends Google Maps links to this app after you allow them under Open by default. Do this once in each profile: every profile has its own install, settings and approval.</string>
+    <string name="link_handling_open_settings">Open by default settings</string>
+    <string name="magic_earth_status_title">Magic Earth</string>
+    <string name="magic_earth_installed">Installed in this profile</string>
+    <string name="magic_earth_missing">Not installed in this profile</string>
+    <string name="host_state_selected">Allowed</string>
+    <string name="host_state_verified">Verified</string>
+    <string name="host_state_none">Not allowed</string>
+    <string name="host_state_family_off">Link type is off</string>
+    <string name="host_state_owned_by">Opened by %1$s</string>
+    <string name="host_owner_explainer">%1$s claims these links as its own, and Android always lets it go first. To send them here, turn off “Open supported links” for %1$s.</string>
+    <string name="host_owner_settings">%1$s link settings</string>
+    <string name="network_access_title">Network access</string>
+    <string name="network_access_on">Allowed</string>
+    <string name="network_access_off">Off. Short links can\'t be opened until the Network permission is on.</string>
+
+    <!-- Control Panel: Behaviour -->
+    <string name="section_behaviour">Behaviour</string>
+    <string name="default_action_title">When a place link opens</string>
+    <string name="default_action_show_place">Show the place</string>
+    <string name="default_action_directions">Start directions</string>
+    <string name="default_action_note">Directions links always open as directions.</string>
+    <string name="fallback_mode_title">When a link has no coordinates</string>
+    <string name="fallback_mode_alert">Show an alert</string>
+    <string name="fallback_mode_name_search">Search Magic Earth by name</string>
+
+    <!-- Control Panel: Link types -->
+    <string name="section_link_types">Link types</string>
+    <string name="link_family_full">Full Google Maps links</string>
+    <string name="link_family_full_detail">google.com/maps, maps.google.com and the .com.au domains</string>
+    <string name="link_family_short">Short links</string>
+    <string name="link_family_short_detail">maps.app.goo.gl and goo.gl/maps. Opening one asks Google\'s redirect server where it points.</string>
+
+    <!-- Control Panel: Test a link -->
+    <string name="section_link_tester">Test a link</string>
+    <string name="link_tester_field">Google Maps link</string>
+    <string name="link_tester_run">Test</string>
+    <string name="link_tester_working">Testing…</string>
+    <string name="link_tester_resolved">Resolved URL</string>
+    <string name="link_tester_kind">Kind</string>
+    <string name="link_tester_coordinates">Coordinates</string>
+    <string name="link_tester_label">Label</string>
+    <string name="link_tester_intent">Intent</string>
+    <string name="link_tester_result">Result</string>
+    <string name="link_tester_open">Open</string>
+    <string name="link_tester_none">None</string>
+    <string name="kind_place">Place</string>
+    <string name="kind_directions">Directions</string>
+    <string name="kind_name_only">Place name only</string>
+
+    <!-- Control Panel: About -->
+    <string name="section_about">About</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_privacy">The only network request this app makes is resolving short links against Google\'s redirect servers. It keeps no history of the links it opens.</string>
+    <string name="about_changelog">Changelog</string>
+</resources>
